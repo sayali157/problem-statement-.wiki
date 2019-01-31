@@ -4,18 +4,58 @@
 ### 2. Designers:Mahantesh.Patil,sakshi.Chougule,sayili.Ghodke,Shashwatsuyash
 ### 3. Clients:Mr.Raghu
 ### 4. Science Museum    
- Question such as 	            This question helps designer to
-1.What is your primary requirement?	
-                      Identify Client’s Objectives
-2.What is the budge of the project?	
-3.How should be the power backup of the robot?	
-4. What should be the dimensions of the robot?	
+|Question such as|This question helps designer to|
+|---------------|--------------------------------|
+|1.What is your primary requirement?|
+|2.What is the budge of the project?|	Identify Client’s Objectives
+|3.How should be the power backup of the robot?|	
+|4. What should be the dimensions of the robot?|
+|5.How much weight of bomb can be lifted by the robot?|	
+|6.What is the time duration to complete the project?| Identify Constraints
+|7.What should be the maximum weight of the prototype?|	
+|8.How should the robot interact with the user?|	Establish Functions
+|9.What should be the efficiency of robot?|
+|10.what durability of the robot do you expect?|	
 
-Identify Constraints
-5.How much weight of bomb can be lifted by the robot? 	
-6.What is the time duration to complete the project?	
-7.What should be the maximum weight of the prototype?	
-8.How should the robot interact with the user?	Establish Functions
-9.What should be the efficiency of robot?	
-10.what durability of the robot do you expect?	
+
+### Following was the information obtained through basic research and customer interaction .
+| Observation and from Lit. survey|Requirements|
+|-----------------------------------|------------|
+|The users should be able to use the robot easily.|The total weight of robot should not exceed 3Kgs.|	
+|Users required durable robot for efficient work.|The robot should be useful atleast for  two years.|
+|Robot should be able to move easily on all kinds of surfaces.|The robot should be able to move on rough surface.|
+|Users should need a good battery backup of robot.|The robot should work continuously for 3 hours.|
+|Considering the cost of all components that are used in product.|The total budget should be in the range of 4000-5000 Rs.
+ 
+
+
+## 1.1Prepare a list of design objectives
+a. The robot should be affordable  .
+b. The robot should be high working efficiency and more durable. 
+c. The robot should be safe enough to perform the operations performed by it.
+
+## 1.2Prioritize the identified design objectives 
+
+### Priorities among various objectives is set through a technique called Pair-Wise Comparison Chart(PCC)
+
+|Goals|Safety|Efficiency of robot|Cost of robot|Score|
+|------|-----|--------------------|------------|------|
+|Safety |***|1|1|2|
+|Efficiency of robot|0|***|1|1|
+|Cost of robot|0|0|***|0|
+ 
+
+
+Goals can be ranked in order of decreasing value of importance and hence it is safety, efficiency and cost.
+
+“Design a robot which works based on gesture control which is affordable, more efficient and safe to use “
+1.3Identify Constraints 
+1. Weight of the Robot should not exceed above 4 Kg.
+2. Dimensions of robot should be 20x20x20cm.
+3. Robot should move on all kind of surface.
+4. Cost of robot should not exceed 4000 Rs.
+
+Problem Defination : qDesign a robot which works based on gesture control which is affordable, more efficient and safe to use. Weight of the Robot should not exceed above 4 Kg. Dimensions of robot should be 20x20x20cm.Robot should move on all kind of surface. Cost of robot should not exceed 4000 Rs.
+
+
 
