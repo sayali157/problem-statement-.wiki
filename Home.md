@@ -1,4 +1,4 @@
-# Phase 1:Problem Defination  
+# Phase 1:Problem Definition  
 ## Case study   
 ### 1. Need Statement:"Gesture Based Robotics" 
 ### 2. Designers:Mahantesh.Patil,Sakshi.Chougule,Sayili.Ghodke,Shashwatsuyash
@@ -49,7 +49,7 @@ c. The robot should be safe enough to perform the operations performed by it.
 ### 2.Efficiency
 ### 3.Cost of the robot
 
-## Problem Defination version1.1
+## Problem Definition version1.1
 ### “Design a robot which works based on gesture control which is affordable, more efficient and safe to use “
 
 ## 1.3Identify Constraints 
@@ -58,7 +58,7 @@ c. The robot should be safe enough to perform the operations performed by it.
 ### 3. Robot should move on all kind of surface.
 ### 4. Cost of robot should not exceed 4000 Rs.
 
-## Problem Defination version1.2
+## Problem Definition version1.2
 ### Design a robot which works based on gesture control which is affordable, more efficient and safe to use. Weight of the Robot should not exceed above 4 Kg. Dimensions of robot should be 20X20X20cm. Robot should move on all kind of surface. Cost of robot should not exceed 4000 Rs.
  
 ## 1.2Establish functions
@@ -66,5 +66,5 @@ c. The robot should be safe enough to perform the operations performed by it.
 ### 2.Work continously for 3 hours and should have no operational cost.
 ### 3.Robot should be rugged.
 
-## Problen Defination version1.3
+## Problen Definition version1.3
 ### Design a robot which works based on gesture control which is affordable, more efficient and safe to use. Weight of the Robot should not exceed above 4 Kg. Dimensions of robot should be 20X20X20cm.Robot should move on all kind of surface. Cost of robot should not exceed 4000 Rs. Robot should be eco-friendly and detect all the command quickly and smoothly. Work continously for 3 hours and should have no operational cost. Robot should be rugged.
